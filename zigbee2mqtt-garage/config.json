@@ -1,6 +1,6 @@
 {
   "name": "Zigbee2MQTT Garage",
-  "version": "2.14.2-1",
+  "version": "2.14.3-1",
   "slug": "zigbee2mqtt_garage",
   "description": "Zigbee2MQTT instance for the garage network",
   "breaking_versions": [

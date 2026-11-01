@@ -1,6 +1,6 @@
 {
   "name": "Zigbee2MQTT Ground",
-  "version": "2.14.2-1",
+  "version": "2.14.3-1",
   "slug": "zigbee2mqtt_ground",
   "description": "Zigbee2MQTT instance for the ground-floor network",
   "breaking_versions": [
