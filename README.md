@@ -22,8 +22,7 @@
 </div>
 
 > [!CAUTION]
-> This is identical to the upstream fork. Its purely for my use as I run 3 seperate instances (through SLZB from SMLite devices). Its basically 3 identical copies
-> So don't bother using it.
+> If you're using a Raspberry Pi, ensure you have at least a Raspberry Pi 4, as running it on a Raspberry Pi 3 may cause instability due to its limited resources.
 
 ## Installation
 
